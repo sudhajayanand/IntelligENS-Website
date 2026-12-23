@@ -1,0 +1,20 @@
+- key: policy
+  name: AI Policy
+  short: Regulation, coordination and institutions.
+  description: How should societies govern AI? We study regulation, international coordination and institutional design, from the EU AI Act to compute governance, and write briefs on live policy questions.
+- key: techgov
+  name: Technical AI Governance
+  short: Evaluations, auditing and oversight.
+  description: "The technical tools that make governance possible: model evaluations, auditing, compute and model monitoring, and interpretability as a basis for oversight."
+- key: alignment
+  name: Ethics & Alignment
+  short: What AI should value, and how to make sure it does.
+  description: What should AI systems value, and how do we make sure they actually do? We work across philosophy and machine learning on alignment, fairness, responsibility and moral status.
+- key: speakers
+  name: Speaker Series
+  short: Researchers and practitioners in conversation.
+  description: Researchers, policymakers and practitioners in conversation with students. Talks are open to all.
+- key: workshops
+  name: Workshops & Hackathons
+  short: Hands-on sessions and build events.
+  description: Hands-on sessions and build events, from interpretability tutorials to policy simulations and weekend hackathons. No prior experience required.

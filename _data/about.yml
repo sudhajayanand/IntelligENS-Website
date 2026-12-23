@@ -1,0 +1,19 @@
+title: About Intellig’ENS
+mission_heading: Our mission
+mission_lede: "Artificial intelligence is advancing faster than our ability to understand, govern or steer it. Some of the risks it raises are systemic: to institutions, to labour markets, to the information we all rely on. Some may be existential."
+mission_body:
+  - "We think these questions deserve the same rigour ENS brings to mathematics, philosophy or biology. Intellig’ENS exists to interrogate and analyse powerful AI: to read closely, argue carefully, build things, and write about what we find."
+  - We are curious rather than alarmist, and critical rather than cynical. Everyone is welcome, whatever their field. You don’t need to code to contribute.
+divisions_heading: Our divisions
+how_heading: How we work
+how:
+  - title: Reading groups
+    text: Small weekly groups working through papers, reports and books.
+  - title: Talks
+    text: Our Speaker Series, open to everyone at ENS and PSL.
+  - title: Workshops & hackathons
+    text: Hands-on sessions and build events. Beginners welcome.
+  - title: The Journal
+    text: Briefs, analysis and essays written by our members.
+cta_heading: Get involved
+cta_text: Whatever your field, there’s a place for you in Intellig’ENS.

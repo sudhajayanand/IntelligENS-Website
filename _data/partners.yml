@@ -1,0 +1,17 @@
+title: Partners
+intro: "We work with organisations that share our commitment to understanding and governing AI responsibly: research labs, academic institutions, nonprofits and companies."
+ways_heading: Ways to partner
+ways:
+  - title: Sponsor an event
+    text: Support our hackathons, talks and workshops.
+  - title: Co-organise
+    text: Host a session or build a joint programme with us.
+  - title: Propose a speaker or challenge
+    text: Bring your research or problem to our students.
+  - title: Support the Journal
+    text: Help us publish rigorous student writing on AI.
+list_heading: Our partners
+empty_text: Our first partners will be announced soon.
+partners: []
+cta_heading: Let’s build something together.
+cta_text: Sponsor a hackathon, bring a speaker, co-design a workshop or propose something entirely new. Write to us with an idea and we’ll take it from there.

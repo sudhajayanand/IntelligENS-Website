@@ -1,0 +1,7 @@
+---
+layout: null
+---
+{% assign items = site.journal | sort: "date" | reverse %}[
+{% for a in items %}{"slug":{{ a.slug | jsonify }},"title":{{ a.title | jsonify }},"division":{{ a.division | jsonify }},"type":{{ a.format | jsonify }},"author":{{ a.author | jsonify }},"date":{{ a.date | date: "%Y-%m-%d" | jsonify }},"tags":{{ a.tags | jsonify }},"excerpt":{{ a.summary | jsonify }},"featured":{% if a.featured %}true{% else %}false{% endif %},"words":{{ a.content | number_of_words }}}{% unless forloop.last %},
+{% endunless %}{% endfor %}
+]

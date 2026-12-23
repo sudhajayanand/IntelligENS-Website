@@ -1,0 +1,17 @@
+# Intellig'ENS — site settings for GitHub Pages (Jekyll). You shouldn't need to edit this.
+title: "Intellig'ENS"
+markdown: kramdown
+collections:
+  journal:
+    output: true
+    permalink: /journal-raw/:slug.html
+defaults:
+  - scope:
+      path: ""
+      type: journal
+    values:
+      layout: raw
+exclude:
+  - README.md
+  - NEW-ARTICLE-TEMPLATE.md
+  - .pages.yml
