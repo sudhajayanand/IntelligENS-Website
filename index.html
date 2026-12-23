@@ -496,6 +496,8 @@ function drawDots(){
   const ctx=c.getContext("2d"); let mx=-1e4,my=-1e4,t0=performance.now(),R;
   const size=()=>{const r=c.getBoundingClientRect(),dpr=devicePixelRatio||1;c.width=r.width*dpr;c.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);R=r};
   size(); addEventListener("resize",size);
+  c.onmousemove=e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top};
+  c.onmouseleave=()=>{mx=my=-1e4};
   cancelAnimationFrame(raf);
   (function frame(now){
     if(!document.body.contains(c)) return;
