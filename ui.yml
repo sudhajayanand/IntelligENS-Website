@@ -1,0 +1,56 @@
+# Interface words (buttons, labels). French versions are in _data/fr/ui.yml
+nav_journal: Journal
+nav_about: About
+nav_partners: Partners
+nav_team: Team
+nav_join: Join us
+read_journal: Read the Journal
+join_arrow: Join us →
+all_articles: All articles →
+no_articles: The first articles are on their way.
+our_mission: Our mission →
+all_ways: All the ways to join →
+online_edition: Online edition
+journal_title: The Journal
+journal_intro: Analysis, briefs and essays from our divisions, recaps of our events, and pieces by our members.
+search_placeholder: Search articles, topics, authors…
+division: Division
+type: Type
+all: All
+society_news: Society news
+article_one: article
+article_many: articles
+nothing: Nothing here yet. Try another filter.
+min_read: min read
+back_journal: ← The Journal
+not_found: Not found
+loading: Loading…
+load_error: This article could not be loaded.
+member_note: Member essays are written by Intellig’ENS members and reflect their own views, not those of the society.
+more_from: More from
+read_division: Read {name} articles →
+about_label: About
+partnerships_label: Partnerships
+team_label: Team
+involved_label: Get involved
+mailing: Mailing list
+email: Email
+subscribe: Subscribe
+follow: Follow
+write_to_us: Write to us
+pitch: Pitch us
+join_button: Join us
+in_fr: In French
+in_en: In English
+f_explore: Explore
+f_involved: Get involved
+f_partner: Partner with us
+partnerships_link: Partnerships →
+home_back: ← Home
+click_enter: Click to enter
+type_news: News
+type_analysis: Analysis
+type_brief: Policy brief
+type_member: Member essay
+type_recap: Event recap
+coming_soon: Coming soon
